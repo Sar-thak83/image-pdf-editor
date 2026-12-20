@@ -22,7 +22,7 @@ A privacy-first web application for photo editing and PDF manipulation. All proc
 
 ### Prerequisites
 
-- Node.js 18.x or higher ([Download](https://nodejs.org/))
+- Node.js 22.x ([Download](https://nodejs.org/))
 - npm, yarn, or pnpm
 
 ### Local Development
@@ -59,7 +59,7 @@ npm start
 2. **Configure build settings:**
    - Build command: `npm run build`
    - Publish directory: `.next`
-   - Node version: `18.x`
+   - Node version: `22.x` (from `.nvmrc`)
 
 The app will auto-deploy on every push to `main`.
 
