@@ -1,0 +1,223 @@
+.return,
+.studio aside button,
+.device,
+.photoDrop .primary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 530;
+}
+.return:hover,
+.device svg {
+  color: var(--blue);
+}
+.studio {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 5%;
+  padding-top: 54px;
+}
+.studio aside {
+  border-right: 1px solid var(--line);
+  padding-right: 24px;
+  min-height: 540px;
+}
+.studio aside h1 {
+  font-size: 26px;
+  letter-spacing: -0.045em;
+}
+.studio aside h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--gray);
+  letter-spacing: 0.1em;
+  font-weight: 620;
+  margin: 32px 12px 10px;
+}
+.studio aside button {
+  color: #45546a;
+  border-radius: 11px;
+  padding: 14px 12px;
+  width: 100%;
+  margin-bottom: 4px;
+}
+.studio aside button:hover {
+  background: #f6f8fc;
+}
+.studio aside button[aria-pressed="true"] {
+  background: #eaf2ff;
+  color: #125bdd;
+}
+.studio aside select {
+  display: none;
+}
+.editor {
+  animation: appear 0.3s;
+  min-width: 0;
+}
+.editor > div:first-child {
+  padding: 12px 0;
+}
+.editor > div > div:first-child {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.editor > div > div:first-child :is(h2, h1) {
+  background: none;
+  color: #101829;
+  font-size: clamp(32px, 3.45vw, 48px);
+  line-height: 1.12;
+  font-weight: 690;
+  letter-spacing: -0.055em;
+  margin-bottom: 14px;
+}
+.editor > div > div:first-child p {
+  font-size: 16px;
+  color: var(--gray);
+  line-height: 1.6;
+}
+.photoDrop {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px dashed #93baff;
+  border-radius: 24px;
+  background: #f7faff;
+  padding: 54px 12px 46px;
+}
+.photoDrop > * {
+  pointer-events: none;
+}
+.photoDrop:hover,
+.photoDrop.dragging {
+  background: #edf5ff;
+  border-color: var(--blue);
+}
+.prints {
+  position: relative;
+  width: 126px;
+  height: 94px;
+  margin: 4px 0 10px;
+}
+.prints:before,
+.prints svg {
+  position: absolute;
+  inset: 0;
+  border: 6px solid white;
+  border-radius: 15px;
+  box-shadow:
+    0 8px 18px #20468526,
+    0 1px 3px #20468520;
+  transition: 0.4s;
+}
+.prints:before {
+  content: "";
+  background: repeating-conic-gradient(#d5e2f6 0 25%, white 0 50%) 0/20px 20px;
+  transform: translate(-14px, -4px) rotate(-13deg);
+}
+.prints svg {
+  transform: translate(12px, 5px) rotate(9deg);
+}
+.photoDrop:hover .prints svg,
+.photoDrop.dragging .prints svg {
+  transform: translate(19px, -3px) rotate(13deg);
+}
+.photoDrop strong {
+  font-size: 21px;
+  font-weight: 620;
+  letter-spacing: -0.035em;
+  margin: 26px 0 4px;
+}
+.photoDrop small,
+.device {
+  color: var(--gray);
+  font-size: 13px;
+}
+.photoDrop .primary {
+  margin-top: 24px;
+  font-size: 16px;
+}
+.device {
+  margin-top: 12px;
+  justify-content: center;
+  font-weight: 430;
+}
+.editor :is(.shadow-xl, .shadow-lg, .shadow-md) {
+  box-shadow: 0 4px 16px #1637620c;
+  border-color: var(--line);
+}
+.editor [class*="bg-gradient-"] {
+  background: #f5f8fc;
+}
+.editor [class*="bg-gradient-"]:is(.text-white, .rounded-full) {
+  background: var(--blue);
+}
+.editor button.bg-gray-600 {
+  background: #edf2fa;
+  color: #23344d;
+}
+.editor [class*="hover:scale"]:hover {
+  scale: 1;
+}
+.editor .animate-pulse {
+  animation: none;
+}
+.editor .space-y-10 > * {
+  margin-bottom: 20px;
+}
+.editor h3 {
+  letter-spacing: -0.035em;
+  font-weight: 610;
+}
+.editor .flex-1 {
+  min-width: 0;
+}
+@media (max-width: 900px) {
+  .studio {
+    display: block;
+    padding-top: 24px;
+  }
+  .studio aside {
+    min-height: 0;
+    border: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+  }
+  .studio aside h1 {
+    font-size: 20px;
+  }
+  .studio aside section {
+    display: none;
+  }
+  .studio aside select {
+    display: block;
+    color: var(--blue);
+    background: #edf4ff;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    max-width: 100%;
+  }
+  .editor .space-x-6.pt-4,
+  .editor .justify-between {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .editor .space-x-6.pt-4 button {
+    margin: 0;
+  }
+  .editor :is(.p-8, .p-6, .px-8) {
+    padding: 16px;
+  }
+  .photoDrop {
+    padding: 38px 10px;
+  }
+}

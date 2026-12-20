@@ -1,4 +1,4 @@
-# Image & PDF Editor
+# FolioWisp
 
 A privacy-first web application for photo editing and PDF manipulation. All processing happens in your browser — no uploads, no server, no data collection.
 
@@ -8,7 +8,7 @@ A privacy-first web application for photo editing and PDF manipulation. All proc
 - **Background Removal** — Remove image backgrounds with AI, export as transparent PNG
 - **Background Changer** — Apply solid colors with passport/visa photo presets (white, blue, red, grey)
 - **Image to PDF** — Combine multiple JPG/PNG images into a single PDF document
-- **PDF Tools** — Merge, split, and convert PDFs (coming soon)
+- **PDF Tools** — Merge, split, compress, organize and convert PDFs
 - **Privacy First** — All processing runs locally in your browser using WebAssembly and TensorFlow.js
 
 ## Live Demo
@@ -16,7 +16,7 @@ A privacy-first web application for photo editing and PDF manipulation. All proc
 🔗 **[Try it now](https://image-pdf-editor-sar-thak83.netlify.app/)** — No signup required!
 
 
-![Photo Tools App](https://raw.githubusercontent.com/Sar-thak83/image-pdf-editor/main/public/screenshot/imageurd.png)
+![FolioWisp photo tools](https://raw.githubusercontent.com/Sar-thak83/image-pdf-editor/main/public/screenshot/imageurd.png)
 
 ## Quick Start
 

@@ -70,13 +70,8 @@ export default function BackgroundChanger() {
   return (
     <div className="max-w-6xl mx-auto px-4 py-8">
       <div className="text-center mb-12">
-        <h2 className="text-4xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent mb-6">
-          Passport Photo Background Changer
-        </h2>
-        <p className="text-gray-600 max-w-2xl mx-auto text-lg leading-relaxed">
-          Upload your photo and select any background color for passport, visa,
-          or ID photo requirements.
-        </p>
+        <h2>Change background</h2>
+        <p>Choose a solid color for your ID photo, passport picture or headshot.</p>
       </div>
 
       {!originalImage ? (
@@ -99,7 +94,7 @@ export default function BackgroundChanger() {
               {/* Visual Color Picker */}
               <div className="relative group">
                 <input
-                  type="color"
+                  type="color" aria-label="Background color"
                   value={selectedColor}
                   onChange={(e) => setSelectedColor(e.target.value)}
                   className="w-20 h-20 cursor-pointer border-4 border-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 appearance-none bg-transparent"
@@ -120,7 +115,7 @@ export default function BackgroundChanger() {
                   Color Value
                 </label>
                 <input
-                  type="text"
+                  type="text" aria-label="Color value"
                   value={selectedColor}
                   onChange={(e) => setSelectedColor(e.target.value)}
                   placeholder="#FFFFFF or rgb(255,255,255)"

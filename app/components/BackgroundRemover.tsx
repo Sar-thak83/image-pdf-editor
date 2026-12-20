@@ -58,13 +58,8 @@ export default function BackgroundRemover() {
   return (
     <div className="max-w-6xl mx-auto px-4 py-8">
       <div className="text-center mb-12">
-        <h2 className="text-4xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent mb-6">
-          Background Remover
-        </h2>
-        <p className="text-gray-600 max-w-2xl mx-auto text-lg leading-relaxed">
-          Upload your photo and we'll automatically remove the background,
-          perfect for ID photos, passport pictures, or professional headshots.
-        </p>
+        <h2>Remove background</h2>
+        <p>Turn a portrait into a transparent image, ready to download.</p>
       </div>
 
       {!originalImage ? (
